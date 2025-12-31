@@ -1,8 +1,7 @@
 # Tri elemental duel
 # 1) Body I\O
-# 2) input output of player and computer -DONE
-# 3) Matrix -DONE
-# 4) File I\O
+# 2) input output of player and computer 
+# 3) Matrix 
 
 from random import randint
 from functools import reduce
@@ -12,8 +11,7 @@ def body():
     score=[0]
     streak=[1]
     while True:
-        print(streak)
-     
+
         try:
          inpt_1=int(input(" press 1 to start :  \n press 2 to quit the game : \n press 3 to view high score : \n press 4 to view streak : \n"))
 
@@ -94,4 +92,5 @@ body()
             
         
         
+
 
